@@ -10,19 +10,22 @@ export L2_HTTP_URL=https://...
 # Chain ID
 export L2_CHAIN_ID=XXX...
 
+# Block time varies across versions, ranging from 1s to 7s.
+# The recommended value is 2s, which we use as an example here.
+export L2_BLOCK_TIME=2
+
+# L2 State Submission Interval
+# The default value is 120. Only modify this if you need to customize the value.
+export OUTPUT_ORACLE_SUBMISSION_INTERVAL=120
+
 # L2 middleware accounts
 # refer to the Oasys documentation for address list:
 # https://docs.oasys.games/docs/verse-developer/how-to-build-verse/optional-configs#address-list
-export L1_HTTP_URL=http://127.0.0.1:8545
-export L2_HTTP_URL=http://127.0.0.1:18545
-export L2_CHAIN_ID=123456789
-export SEQUENCER_ADDRESS=0xa914B9cA99677b5B9B4931D25Cd634aA9D10C537
-export PROPOSER_ADDRESS=0xa8d4AcF8081A20d2EFb2229169bc52750Cb085D4
-export MESSAGE_RELAYER_ADDRESS=0x6a9a1914b1080C0C0409565A1536B338fb1E51De
-export BATCHER_ADDRESS=0xEd98afe5ED8424A251DD0b7813f67DB2833531eF
-export OUTPUT_ORACLE_ADDRESS=0x82AF673f3a3C3B54f8114d87d744E53C6be362Ee
-export L2_BLOCK_TIME=2
-export OUTPUT_ORACLE_SUBMISSION_INTERVAL=120
+export SEQUENCER_ADDRESS=0x00... (OP_SEQUENCER)
+export PROPOSER_ADDRESS=0x00... (OP_PROPOSER)
+export MESSAGE_RELAYER_ADDRESS=0x00... (OP_RELAYER)
+export BATCHER_ADDRESS=0x00... (OP_BATCHER)
+export OUTPUT_ORACLE_ADDRESS=0x00... (L2_OUTPUT_ORACLE)
 ```
 
 Download scripts, then execute script:
