@@ -3,7 +3,7 @@ L2間クロスチェーンメッセージングについて議論を深めるこ
 
 ## 案: Unified BridgeとShared Sequencerの合わせ技
 - Shared Sequencerはトランザクションの順序づけだけ行う（実行しない）
-- L2トークンの残高はオンチェーンデータから再構成されてオフチェーンで復元可能
+- L2トークン残高はオンチェーンデータから誰でも再構成可能
 
 ## Depositのフロー
 1. ユーザAはUnifiedBridgeにOASをデポジット。このときVerseXタグを付与する
